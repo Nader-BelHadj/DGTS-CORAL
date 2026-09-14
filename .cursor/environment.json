@@ -1,0 +1,4 @@
+{
+  "name": "DGTS-CORAL",
+  "install": "pip install -r requirements.txt"
+}

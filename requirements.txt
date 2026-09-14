@@ -1,0 +1,17 @@
+# DGTS-CORAL runtime dependencies.
+# CPU-only torch/torchvision builds are used so the pipeline runs anywhere
+# (the code auto-selects CUDA at runtime when a GPU is present).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+
+timm==1.0.11
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+opencv-python-headless>=4.10
+Pillow>=10.4
+matplotlib>=3.9
+seaborn>=0.13
+tqdm>=4.66
